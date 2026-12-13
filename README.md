@@ -2,7 +2,7 @@
 
 A benchmark-driven hardware/software co-design project for signed integer matrix multiplication. The system selects and executes CPU, CUDA GPU or simulated FPGA backends using measured performance profiles and workload constraints. A separate batch runtime experiment explores the cost of repeated backend initialization.
 
-**Version 1.0 — research/engineering prototype.** CPU and GPU execute on physical hardware; FPGA execution uses Verilator RTL simulation. Vivado implementation reports provide resource and constrained-path timing evidence, not measurements from a physical FPGA board.
+**Version 1.0.1 — research/engineering prototype.** CPU and GPU execute on physical hardware; FPGA execution uses Verilator RTL simulation. Vivado implementation reports provide resource and constrained-path timing evidence, not measurements from a physical FPGA board.
 
 ## Highlights
 
@@ -18,7 +18,6 @@ A benchmark-driven hardware/software co-design project for signed integer matrix
 ```mermaid
 flowchart TD
     A[Input matrices A and B / workload policy] --> S[Profile-based scheduler v3]
-    P[(87 benchmark profiles)] --> S
     S --> D[Unified text-file dispatch interface]
     D --> C[CPU: C++ / AVX2 / OpenMP]
     D --> G[GPU: CUDA naive or tiled]
@@ -180,12 +179,11 @@ software/cpu/   CPU algorithms, benchmark, dispatch and batch executables (sourc
 software/gpu/   CUDA algorithms, benchmark, dispatch and batch executables (source)
 software/fpga/  Verilator host, tiling, dispatch and batch executables (source)
 software/common/ Shared text and binary matrix interfaces
-runtime/        Scheduler versions, build and evaluation scripts
+runtime/        Scheduler, build and evaluation scripts
 benchmarks/     Raw measurements, summaries and Vivado reports
 constraints/    FPGA constraints
 synthesis/      FPGA synthesis scripts
 verification/   RTL verification
-tests/         Additional tests
 documentation/ Performance figures
 ```
 
