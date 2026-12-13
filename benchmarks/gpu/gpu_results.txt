@@ -1,0 +1,170 @@
+===== NAIVE GPU: 1 =====
+Matrix size: 1 x 1
+Benchmark runs: 20
+Median kernel time: 0.004752 ms
+Median end-to-end time: 0.17125 ms
+GPU first result: -2475
+CPU first result: -2475
+Correctness: PASS
+===== TILED GPU: 1 =====
+Matrix size: 1 x 1
+Benchmark runs: 20
+Median kernel time: 0.004672 ms
+Median end-to-end time: 0.1506 ms
+GPU first result: -2475
+CPU first result: -2475
+Correctness: PASS
+
+===== NAIVE GPU: 15 =====
+Matrix size: 15 x 15
+Benchmark runs: 20
+Median kernel time: 0.005696 ms
+Median end-to-end time: 0.14735 ms
+GPU first result: -37710
+CPU first result: -37710
+Correctness: PASS
+===== TILED GPU: 15 =====
+Matrix size: 15 x 15
+Benchmark runs: 20
+Median kernel time: 0.00488 ms
+Median end-to-end time: 0.14815 ms
+GPU first result: -37710
+CPU first result: -37710
+Correctness: PASS
+
+===== NAIVE GPU: 16 =====
+Matrix size: 16 x 16
+Benchmark runs: 20
+Median kernel time: 0.005216 ms
+Median end-to-end time: 0.15295 ms
+GPU first result: 930
+CPU first result: 930
+Correctness: PASS
+===== TILED GPU: 16 =====
+Matrix size: 16 x 16
+Benchmark runs: 20
+Median kernel time: 0.005088 ms
+Median end-to-end time: 0.1803 ms
+GPU first result: 930
+CPU first result: 930
+Correctness: PASS
+
+===== NAIVE GPU: 17 =====
+Matrix size: 17 x 17
+Benchmark runs: 20
+Median kernel time: 0.005488 ms
+Median end-to-end time: 0.14685 ms
+GPU first result: 5112
+CPU first result: 5112
+Correctness: PASS
+===== TILED GPU: 17 =====
+Matrix size: 17 x 17
+Benchmark runs: 20
+Median kernel time: 0.005824 ms
+Median end-to-end time: 0.1457 ms
+GPU first result: 5112
+CPU first result: 5112
+Correctness: PASS
+
+===== NAIVE GPU: 33 =====
+Matrix size: 33 x 33
+Benchmark runs: 20
+Median kernel time: 0.005872 ms
+Median end-to-end time: 0.14905 ms
+GPU first result: 61575
+CPU first result: 61575
+Correctness: PASS
+===== TILED GPU: 33 =====
+Matrix size: 33 x 33
+Benchmark runs: 20
+Median kernel time: 0.006144 ms
+Median end-to-end time: 0.1571 ms
+GPU first result: 61575
+CPU first result: 61575
+Correctness: PASS
+
+===== NAIVE GPU: 127 =====
+Matrix size: 127 x 127
+Benchmark runs: 20
+Median kernel time: 0.03032 ms
+Median end-to-end time: 0.19485 ms
+GPU first result: 51089
+CPU first result: 51089
+Correctness: PASS
+===== TILED GPU: 127 =====
+Matrix size: 127 x 127
+Benchmark runs: 20
+Median kernel time: 0.028864 ms
+Median end-to-end time: 0.1855 ms
+GPU first result: 51089
+CPU first result: 51089
+Correctness: PASS
+
+===== NAIVE GPU: 128 =====
+Matrix size: 128 x 128
+Benchmark runs: 20
+Median kernel time: 0.018432 ms
+Median end-to-end time: 0.1897 ms
+GPU first result: 2324
+CPU first result: 2324
+Correctness: PASS
+===== TILED GPU: 128 =====
+Matrix size: 128 x 128
+Benchmark runs: 20
+Median kernel time: 0.014144 ms
+Median end-to-end time: 0.18875 ms
+GPU first result: 2324
+CPU first result: 2324
+Correctness: PASS
+
+===== NAIVE GPU: 256 =====
+Matrix size: 256 x 256
+Benchmark runs: 20
+Median kernel time: 0.1024 ms
+Median end-to-end time: 0.3488 ms
+GPU first result: 103971
+CPU first result: 103971
+Correctness: PASS
+===== TILED GPU: 256 =====
+Matrix size: 256 x 256
+Benchmark runs: 20
+Median kernel time: 0.069616 ms
+Median end-to-end time: 0.31975 ms
+GPU first result: 103971
+CPU first result: 103971
+Correctness: PASS
+
+===== NAIVE GPU: 512 =====
+Matrix size: 512 x 512
+Benchmark runs: 20
+Median kernel time: 0.815216 ms
+Median end-to-end time: 1.41025 ms
+GPU first result: 81836
+CPU first result: 81836
+Correctness: PASS
+===== TILED GPU: 512 =====
+Matrix size: 512 x 512
+Benchmark runs: 20
+Median kernel time: 0.544256 ms
+Median end-to-end time: 1.13895 ms
+GPU first result: 81836
+CPU first result: 81836
+Correctness: PASS
+
+===== NAIVE GPU: 1024 =====
+Matrix size: 1024 x 1024
+Benchmark runs: 20
+Median kernel time: 6.0103 ms
+Median end-to-end time: 8.25845 ms
+GPU first result: -219697
+CPU first result: -219697
+Correctness: PASS
+===== TILED GPU: 1024 =====
+Matrix size: 1024 x 1024
+Benchmark runs: 20
+Median kernel time: 3.89771 ms
+Median end-to-end time: 6.31675 ms
+GPU first result: -219697
+CPU first result: -219697
+Correctness: PASS
+

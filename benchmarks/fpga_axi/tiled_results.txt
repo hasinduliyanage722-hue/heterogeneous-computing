@@ -1,0 +1,99 @@
+Matrix size: 1 x 1
+4x4 accelerator transactions: 1
+Total simulated AXI cycles: 45
+Estimated AXI time at 100 MHz: 0.000450 ms
+FPGA first result: -2475
+CPU first result: -2475
+Correctness: PASS
+Note: estimate excludes host packing, accumulation and physical link overhead.
+
+Matrix size: 4 x 4
+4x4 accelerator transactions: 1
+Total simulated AXI cycles: 45
+Estimated AXI time at 100 MHz: 0.000450 ms
+FPGA first result: -6713
+CPU first result: -6713
+Correctness: PASS
+Note: estimate excludes host packing, accumulation and physical link overhead.
+
+Matrix size: 5 x 5
+4x4 accelerator transactions: 8
+Total simulated AXI cycles: 360
+Estimated AXI time at 100 MHz: 0.003600 ms
+FPGA first result: -17982
+CPU first result: -17982
+Correctness: PASS
+Note: estimate excludes host packing, accumulation and physical link overhead.
+
+Matrix size: 8 x 8
+4x4 accelerator transactions: 8
+Total simulated AXI cycles: 360
+Estimated AXI time at 100 MHz: 0.003600 ms
+FPGA first result: -5659
+CPU first result: -5659
+Correctness: PASS
+Note: estimate excludes host packing, accumulation and physical link overhead.
+
+Matrix size: 15 x 15
+4x4 accelerator transactions: 64
+Total simulated AXI cycles: 2880
+Estimated AXI time at 100 MHz: 0.028800 ms
+FPGA first result: -37710
+CPU first result: -37710
+Correctness: PASS
+Note: estimate excludes host packing, accumulation and physical link overhead.
+
+Matrix size: 16 x 16
+4x4 accelerator transactions: 64
+Total simulated AXI cycles: 2880
+Estimated AXI time at 100 MHz: 0.028800 ms
+FPGA first result: 930
+CPU first result: 930
+Correctness: PASS
+Note: estimate excludes host packing, accumulation and physical link overhead.
+
+Matrix size: 17 x 17
+4x4 accelerator transactions: 125
+Total simulated AXI cycles: 5625
+Estimated AXI time at 100 MHz: 0.056250 ms
+FPGA first result: 5112
+CPU first result: 5112
+Correctness: PASS
+Note: estimate excludes host packing, accumulation and physical link overhead.
+
+Matrix size: 33 x 33
+4x4 accelerator transactions: 729
+Total simulated AXI cycles: 32805
+Estimated AXI time at 100 MHz: 0.328050 ms
+FPGA first result: 61575
+CPU first result: 61575
+Correctness: PASS
+Note: estimate excludes host packing, accumulation and physical link overhead.
+
+Matrix size: 64 x 64
+4x4 accelerator transactions: 4096
+Total simulated AXI cycles: 184320
+Estimated AXI time at 100 MHz: 1.843200 ms
+FPGA first result: -14824
+CPU first result: -14824
+Correctness: PASS
+Note: estimate excludes host packing, accumulation and physical link overhead.
+
+Matrix size: 127 x 127
+4x4 accelerator transactions: 32768
+Total simulated AXI cycles: 1474560
+Estimated AXI time at 100 MHz: 14.745600 ms
+FPGA first result: 51089
+CPU first result: 51089
+Correctness: PASS
+Note: estimate excludes host packing, accumulation and physical link overhead.
+
+Matrix size: 128 x 128
+4x4 accelerator transactions: 32768
+Total simulated AXI cycles: 1474560
+Estimated AXI time at 100 MHz: 14.745600 ms
+FPGA first result: 2324
+CPU first result: 2324
+Correctness: PASS
+Note: estimate excludes host packing, accumulation and physical link overhead.
+

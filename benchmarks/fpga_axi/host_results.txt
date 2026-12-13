@@ -1,0 +1,36 @@
+Starting FPGA host application
+PASS: Accelerator reset
+PASS: Standard matrix test
+PASS: Identity matrix test
+PASS: Zero matrix test
+
+Starting randomised tests...
+PASS: 10/100 random tests
+PASS: 20/100 random tests
+PASS: 30/100 random tests
+PASS: 40/100 random tests
+PASS: 50/100 random tests
+PASS: 60/100 random tests
+PASS: 70/100 random tests
+PASS: 80/100 random tests
+PASS: 90/100 random tests
+PASS: 100/100 random tests
+
+--- FIRST TEST TIMING ---
+Input transfer: 8 cycles
+Control operations: 5 cycles
+Wait for result: 14 cycles
+Output transfer: 16 cycles
+Total: 45 cycles
+
+--- AVERAGE RANDOM TEST TIMING ---
+Input transfer: 8.00 cycles
+Control operations: 5.00 cycles
+Wait for result: 14.00 cycles
+Output transfer: 16.00 cycles
+Average total: 45.00 cycles
+
+--------------------------------
+ALL 103 MATRIX TESTS PASSED
+1648 matrix elements verified
+--------------------------------

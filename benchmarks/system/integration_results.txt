@@ -1,0 +1,590 @@
+===== SYSTEM TEST 1 =====
+Matrix size: 16 x 16
+Policy: latency
+  CPU  explicit_simd          0.000800000 ms
+  CPU  baseline_avx2          0.001100000 ms
+  CPU  parallel_simd_6        0.001400000 ms
+  CPU  parallel_simd_12       0.002300000 ms
+  FPGA systolic_4x4_tiled     0.028800000 ms (simulated AXI estimate) [ineligible for policy]
+  GPU  naive                  0.152950000 ms
+  GPU  tiled                  0.180300000 ms
+Selected backend: CPU
+Selected implementation: explicit_simd
+Requested threads: 1
+Profile latency: 0.000800000 ms
+Lowest recorded median among eligible exact-size profiles.
+
+Dispatching selected backend...
+CPU computation time (single run): 0.0014 ms
+First result: 10223
+Verified elements: 256
+Correctness: PASS
+Process wall time (startup, I/O and validation included): 12.385 ms
+Result matrix saved to: runtime/results/result_16_latency.txt
+Matrix size: 512 x 512
+Policy: latency
+  CPU  parallel_simd_12       5.437150000 ms
+  CPU  parallel_simd_6        6.846650000 ms
+  CPU  baseline_avx2          11.084199500 ms
+  CPU  explicit_simd          21.839299500 ms
+  GPU  tiled                  1.138950000 ms
+  GPU  naive                  1.410250000 ms
+Selected backend: GPU
+Selected implementation: tiled
+Profile latency: 1.138950000 ms
+Lowest recorded median among eligible exact-size profiles.
+
+Dispatching selected backend...
+GPU transfer + computation time (single run): 2.6251 ms
+First result: 112248
+Verified elements: 262144
+Correctness: PASS
+Process wall time (startup, I/O and validation included): 478.616 ms
+Result matrix saved to: runtime/results/result_512_latency.txt
+Matrix size: 4 x 4
+Policy: streaming
+  CPU  baseline_avx2          0.000100000 ms [ineligible for policy]
+  CPU  explicit_simd          0.000100000 ms [ineligible for policy]
+  CPU  parallel_simd_6        0.000900000 ms [ineligible for policy]
+  CPU  parallel_simd_12       0.001200000 ms [ineligible for policy]
+  FPGA systolic_4x4_tiled     0.000450000 ms (simulated AXI estimate)
+Scenario only: FPGA latency excludes host packing, accumulation and physical link overhead.
+Measured CPU/GPU and estimated FPGA times are not equivalent end-to-end measurements.
+Selected backend: FPGA
+Selected implementation: systolic_4x4_tiled
+Profile latency: 0.000450000 ms
+Native 4x4 FPGA-local streaming scenario; selection is based on data placement, not a latency win.
+FPGA execution target: Verilator simulation only; physical hardware not verified.
+
+Dispatching selected backend...
+Execution: Verilator RTL simulation (not physical FPGA)
+Simulated AXI cycles: 45
+Estimated AXI time at 100 MHz: 0.00045 ms
+Actual simulation wall time (includes host tiling): 0.015 ms
+First result: 8790
+Verified elements: 16
+Correctness: PASS
+Process wall time (startup, I/O and validation included): 10.328 ms
+Result matrix saved to: runtime/results/result_4_streaming.txt
+Matrix size: 16 x 16
+Policy: offload
+  CPU  explicit_simd          0.000800000 ms [ineligible for policy]
+  CPU  baseline_avx2          0.001100000 ms [ineligible for policy]
+  CPU  parallel_simd_6        0.001400000 ms [ineligible for policy]
+  CPU  parallel_simd_12       0.002300000 ms [ineligible for policy]
+  FPGA systolic_4x4_tiled     0.028800000 ms (simulated AXI estimate)
+  GPU  naive                  0.152950000 ms
+  GPU  tiled                  0.180300000 ms
+Scenario only: FPGA latency excludes host packing, accumulation and physical link overhead.
+Measured CPU/GPU and estimated FPGA times are not equivalent end-to-end measurements.
+Selected backend: FPGA
+Selected implementation: systolic_4x4_tiled
+Profile latency: 0.028800000 ms
+Lowest eligible profile value in this scenario; mixed measured and estimated timings are exploratory.
+FPGA execution target: Verilator simulation only; physical hardware not verified.
+
+Dispatching selected backend...
+Execution: Verilator RTL simulation (not physical FPGA)
+Simulated AXI cycles: 2880
+Estimated AXI time at 100 MHz: 0.0288 ms
+Actual simulation wall time (includes host tiling): 0.864201 ms
+First result: 10223
+Verified elements: 256
+Correctness: PASS
+Process wall time (startup, I/O and validation included): 11.425 ms
+Result matrix saved to: runtime/results/result_16_offload.txt
+Matrix size: 128 x 128
+Policy: offload
+  CPU  parallel_simd_6        0.084650000 ms [ineligible for policy]
+  CPU  baseline_avx2          0.183500000 ms [ineligible for policy]
+  CPU  parallel_simd_12       0.202000000 ms [ineligible for policy]
+  CPU  explicit_simd          0.323800000 ms [ineligible for policy]
+  FPGA systolic_4x4_tiled     14.745600000 ms (simulated AXI estimate)
+  GPU  tiled                  0.188750000 ms
+  GPU  naive                  0.189700000 ms
+Scenario only: FPGA latency excludes host packing, accumulation and physical link overhead.
+Measured CPU/GPU and estimated FPGA times are not equivalent end-to-end measurements.
+Selected backend: GPU
+Selected implementation: tiled
+Profile latency: 0.188750000 ms
+Lowest eligible profile value in this scenario; mixed measured and estimated timings are exploratory.
+
+Dispatching selected backend...
+GPU transfer + computation time (single run): 1.5508 ms
+First result: -32222
+Verified elements: 16384
+Correctness: PASS
+Process wall time (startup, I/O and validation included): 224.043 ms
+Result matrix saved to: runtime/results/result_128_offload.txt
+===== SYSTEM TEST 2 =====
+Matrix size: 16 x 16
+Policy: latency
+  CPU  explicit_simd          0.000800000 ms
+  CPU  baseline_avx2          0.001100000 ms
+  CPU  parallel_simd_6        0.001400000 ms
+  CPU  parallel_simd_12       0.002300000 ms
+  FPGA systolic_4x4_tiled     0.028800000 ms (simulated AXI estimate) [ineligible for policy]
+  GPU  naive                  0.152950000 ms
+  GPU  tiled                  0.180300000 ms
+Selected backend: CPU
+Selected implementation: explicit_simd
+Requested threads: 1
+Profile latency: 0.000800000 ms
+Lowest recorded median among eligible exact-size profiles.
+
+Dispatching selected backend...
+CPU computation time (single run): 0.0015 ms
+First result: 10223
+Verified elements: 256
+Correctness: PASS
+Process wall time (startup, I/O and validation included): 7.726 ms
+Result matrix saved to: runtime/results/result_16_latency.txt
+Matrix size: 512 x 512
+Policy: latency
+  CPU  parallel_simd_12       5.437150000 ms
+  CPU  parallel_simd_6        6.846650000 ms
+  CPU  baseline_avx2          11.084199500 ms
+  CPU  explicit_simd          21.839299500 ms
+  GPU  tiled                  1.138950000 ms
+  GPU  naive                  1.410250000 ms
+Selected backend: GPU
+Selected implementation: tiled
+Profile latency: 1.138950000 ms
+Lowest recorded median among eligible exact-size profiles.
+
+Dispatching selected backend...
+GPU transfer + computation time (single run): 2.5982 ms
+First result: 112248
+Verified elements: 262144
+Correctness: PASS
+Process wall time (startup, I/O and validation included): 461.716 ms
+Result matrix saved to: runtime/results/result_512_latency.txt
+Matrix size: 4 x 4
+Policy: streaming
+  CPU  baseline_avx2          0.000100000 ms [ineligible for policy]
+  CPU  explicit_simd          0.000100000 ms [ineligible for policy]
+  CPU  parallel_simd_6        0.000900000 ms [ineligible for policy]
+  CPU  parallel_simd_12       0.001200000 ms [ineligible for policy]
+  FPGA systolic_4x4_tiled     0.000450000 ms (simulated AXI estimate)
+Scenario only: FPGA latency excludes host packing, accumulation and physical link overhead.
+Measured CPU/GPU and estimated FPGA times are not equivalent end-to-end measurements.
+Selected backend: FPGA
+Selected implementation: systolic_4x4_tiled
+Profile latency: 0.000450000 ms
+Native 4x4 FPGA-local streaming scenario; selection is based on data placement, not a latency win.
+FPGA execution target: Verilator simulation only; physical hardware not verified.
+
+Dispatching selected backend...
+Execution: Verilator RTL simulation (not physical FPGA)
+Simulated AXI cycles: 45
+Estimated AXI time at 100 MHz: 0.00045 ms
+Actual simulation wall time (includes host tiling): 0.0147 ms
+First result: 8790
+Verified elements: 16
+Correctness: PASS
+Process wall time (startup, I/O and validation included): 10.512 ms
+Result matrix saved to: runtime/results/result_4_streaming.txt
+Matrix size: 16 x 16
+Policy: offload
+  CPU  explicit_simd          0.000800000 ms [ineligible for policy]
+  CPU  baseline_avx2          0.001100000 ms [ineligible for policy]
+  CPU  parallel_simd_6        0.001400000 ms [ineligible for policy]
+  CPU  parallel_simd_12       0.002300000 ms [ineligible for policy]
+  FPGA systolic_4x4_tiled     0.028800000 ms (simulated AXI estimate)
+  GPU  naive                  0.152950000 ms
+  GPU  tiled                  0.180300000 ms
+Scenario only: FPGA latency excludes host packing, accumulation and physical link overhead.
+Measured CPU/GPU and estimated FPGA times are not equivalent end-to-end measurements.
+Selected backend: FPGA
+Selected implementation: systolic_4x4_tiled
+Profile latency: 0.028800000 ms
+Lowest eligible profile value in this scenario; mixed measured and estimated timings are exploratory.
+FPGA execution target: Verilator simulation only; physical hardware not verified.
+
+Dispatching selected backend...
+Execution: Verilator RTL simulation (not physical FPGA)
+Simulated AXI cycles: 2880
+Estimated AXI time at 100 MHz: 0.0288 ms
+Actual simulation wall time (includes host tiling): 0.8616 ms
+First result: 10223
+Verified elements: 256
+Correctness: PASS
+Process wall time (startup, I/O and validation included): 11.245 ms
+Result matrix saved to: runtime/results/result_16_offload.txt
+Matrix size: 128 x 128
+Policy: offload
+  CPU  parallel_simd_6        0.084650000 ms [ineligible for policy]
+  CPU  baseline_avx2          0.183500000 ms [ineligible for policy]
+  CPU  parallel_simd_12       0.202000000 ms [ineligible for policy]
+  CPU  explicit_simd          0.323800000 ms [ineligible for policy]
+  FPGA systolic_4x4_tiled     14.745600000 ms (simulated AXI estimate)
+  GPU  tiled                  0.188750000 ms
+  GPU  naive                  0.189700000 ms
+Scenario only: FPGA latency excludes host packing, accumulation and physical link overhead.
+Measured CPU/GPU and estimated FPGA times are not equivalent end-to-end measurements.
+Selected backend: GPU
+Selected implementation: tiled
+Profile latency: 0.188750000 ms
+Lowest eligible profile value in this scenario; mixed measured and estimated timings are exploratory.
+
+Dispatching selected backend...
+GPU transfer + computation time (single run): 1.4554 ms
+First result: -32222
+Verified elements: 16384
+Correctness: PASS
+Process wall time (startup, I/O and validation included): 219.890 ms
+Result matrix saved to: runtime/results/result_128_offload.txt
+===== SYSTEM TEST 3 =====
+Matrix size: 16 x 16
+Policy: latency
+  CPU  explicit_simd          0.000800000 ms
+  CPU  baseline_avx2          0.001100000 ms
+  CPU  parallel_simd_6        0.001400000 ms
+  CPU  parallel_simd_12       0.002300000 ms
+  FPGA systolic_4x4_tiled     0.028800000 ms (simulated AXI estimate) [ineligible for policy]
+  GPU  naive                  0.152950000 ms
+  GPU  tiled                  0.180300000 ms
+Selected backend: CPU
+Selected implementation: explicit_simd
+Requested threads: 1
+Profile latency: 0.000800000 ms
+Lowest recorded median among eligible exact-size profiles.
+
+Dispatching selected backend...
+CPU computation time (single run): 0.0019 ms
+First result: 10223
+Verified elements: 256
+Correctness: PASS
+Process wall time (startup, I/O and validation included): 7.875 ms
+Result matrix saved to: runtime/results/result_16_latency.txt
+Matrix size: 512 x 512
+Policy: latency
+  CPU  parallel_simd_12       5.437150000 ms
+  CPU  parallel_simd_6        6.846650000 ms
+  CPU  baseline_avx2          11.084199500 ms
+  CPU  explicit_simd          21.839299500 ms
+  GPU  tiled                  1.138950000 ms
+  GPU  naive                  1.410250000 ms
+Selected backend: GPU
+Selected implementation: tiled
+Profile latency: 1.138950000 ms
+Lowest recorded median among eligible exact-size profiles.
+
+Dispatching selected backend...
+GPU transfer + computation time (single run): 2.6248 ms
+First result: 112248
+Verified elements: 262144
+Correctness: PASS
+Process wall time (startup, I/O and validation included): 499.852 ms
+Result matrix saved to: runtime/results/result_512_latency.txt
+Matrix size: 4 x 4
+Policy: streaming
+  CPU  baseline_avx2          0.000100000 ms [ineligible for policy]
+  CPU  explicit_simd          0.000100000 ms [ineligible for policy]
+  CPU  parallel_simd_6        0.000900000 ms [ineligible for policy]
+  CPU  parallel_simd_12       0.001200000 ms [ineligible for policy]
+  FPGA systolic_4x4_tiled     0.000450000 ms (simulated AXI estimate)
+Scenario only: FPGA latency excludes host packing, accumulation and physical link overhead.
+Measured CPU/GPU and estimated FPGA times are not equivalent end-to-end measurements.
+Selected backend: FPGA
+Selected implementation: systolic_4x4_tiled
+Profile latency: 0.000450000 ms
+Native 4x4 FPGA-local streaming scenario; selection is based on data placement, not a latency win.
+FPGA execution target: Verilator simulation only; physical hardware not verified.
+
+Dispatching selected backend...
+Execution: Verilator RTL simulation (not physical FPGA)
+Simulated AXI cycles: 45
+Estimated AXI time at 100 MHz: 0.00045 ms
+Actual simulation wall time (includes host tiling): 0.0144 ms
+First result: 8790
+Verified elements: 16
+Correctness: PASS
+Process wall time (startup, I/O and validation included): 10.320 ms
+Result matrix saved to: runtime/results/result_4_streaming.txt
+Matrix size: 16 x 16
+Policy: offload
+  CPU  explicit_simd          0.000800000 ms [ineligible for policy]
+  CPU  baseline_avx2          0.001100000 ms [ineligible for policy]
+  CPU  parallel_simd_6        0.001400000 ms [ineligible for policy]
+  CPU  parallel_simd_12       0.002300000 ms [ineligible for policy]
+  FPGA systolic_4x4_tiled     0.028800000 ms (simulated AXI estimate)
+  GPU  naive                  0.152950000 ms
+  GPU  tiled                  0.180300000 ms
+Scenario only: FPGA latency excludes host packing, accumulation and physical link overhead.
+Measured CPU/GPU and estimated FPGA times are not equivalent end-to-end measurements.
+Selected backend: FPGA
+Selected implementation: systolic_4x4_tiled
+Profile latency: 0.028800000 ms
+Lowest eligible profile value in this scenario; mixed measured and estimated timings are exploratory.
+FPGA execution target: Verilator simulation only; physical hardware not verified.
+
+Dispatching selected backend...
+Execution: Verilator RTL simulation (not physical FPGA)
+Simulated AXI cycles: 2880
+Estimated AXI time at 100 MHz: 0.0288 ms
+Actual simulation wall time (includes host tiling): 0.8793 ms
+First result: 10223
+Verified elements: 256
+Correctness: PASS
+Process wall time (startup, I/O and validation included): 10.708 ms
+Result matrix saved to: runtime/results/result_16_offload.txt
+Matrix size: 128 x 128
+Policy: offload
+  CPU  parallel_simd_6        0.084650000 ms [ineligible for policy]
+  CPU  baseline_avx2          0.183500000 ms [ineligible for policy]
+  CPU  parallel_simd_12       0.202000000 ms [ineligible for policy]
+  CPU  explicit_simd          0.323800000 ms [ineligible for policy]
+  FPGA systolic_4x4_tiled     14.745600000 ms (simulated AXI estimate)
+  GPU  tiled                  0.188750000 ms
+  GPU  naive                  0.189700000 ms
+Scenario only: FPGA latency excludes host packing, accumulation and physical link overhead.
+Measured CPU/GPU and estimated FPGA times are not equivalent end-to-end measurements.
+Selected backend: GPU
+Selected implementation: tiled
+Profile latency: 0.188750000 ms
+Lowest eligible profile value in this scenario; mixed measured and estimated timings are exploratory.
+
+Dispatching selected backend...
+GPU transfer + computation time (single run): 1.5442 ms
+First result: -32222
+Verified elements: 16384
+Correctness: PASS
+Process wall time (startup, I/O and validation included): 221.701 ms
+Result matrix saved to: runtime/results/result_128_offload.txt
+===== SYSTEM TEST 4 =====
+Matrix size: 16 x 16
+Policy: latency
+  CPU  explicit_simd          0.000800000 ms
+  CPU  baseline_avx2          0.001100000 ms
+  CPU  parallel_simd_6        0.001400000 ms
+  CPU  parallel_simd_12       0.002300000 ms
+  FPGA systolic_4x4_tiled     0.028800000 ms (simulated AXI estimate) [ineligible for policy]
+  GPU  naive                  0.152950000 ms
+  GPU  tiled                  0.180300000 ms
+Selected backend: CPU
+Selected implementation: explicit_simd
+Requested threads: 1
+Profile latency: 0.000800000 ms
+Lowest recorded median among eligible exact-size profiles.
+
+Dispatching selected backend...
+CPU computation time (single run): 0.0016 ms
+First result: 10223
+Verified elements: 256
+Correctness: PASS
+Process wall time (startup, I/O and validation included): 7.672 ms
+Result matrix saved to: runtime/results/result_16_latency.txt
+Matrix size: 512 x 512
+Policy: latency
+  CPU  parallel_simd_12       5.437150000 ms
+  CPU  parallel_simd_6        6.846650000 ms
+  CPU  baseline_avx2          11.084199500 ms
+  CPU  explicit_simd          21.839299500 ms
+  GPU  tiled                  1.138950000 ms
+  GPU  naive                  1.410250000 ms
+Selected backend: GPU
+Selected implementation: tiled
+Profile latency: 1.138950000 ms
+Lowest recorded median among eligible exact-size profiles.
+
+Dispatching selected backend...
+GPU transfer + computation time (single run): 2.5178 ms
+First result: 112248
+Verified elements: 262144
+Correctness: PASS
+Process wall time (startup, I/O and validation included): 446.985 ms
+Result matrix saved to: runtime/results/result_512_latency.txt
+Matrix size: 4 x 4
+Policy: streaming
+  CPU  baseline_avx2          0.000100000 ms [ineligible for policy]
+  CPU  explicit_simd          0.000100000 ms [ineligible for policy]
+  CPU  parallel_simd_6        0.000900000 ms [ineligible for policy]
+  CPU  parallel_simd_12       0.001200000 ms [ineligible for policy]
+  FPGA systolic_4x4_tiled     0.000450000 ms (simulated AXI estimate)
+Scenario only: FPGA latency excludes host packing, accumulation and physical link overhead.
+Measured CPU/GPU and estimated FPGA times are not equivalent end-to-end measurements.
+Selected backend: FPGA
+Selected implementation: systolic_4x4_tiled
+Profile latency: 0.000450000 ms
+Native 4x4 FPGA-local streaming scenario; selection is based on data placement, not a latency win.
+FPGA execution target: Verilator simulation only; physical hardware not verified.
+
+Dispatching selected backend...
+Execution: Verilator RTL simulation (not physical FPGA)
+Simulated AXI cycles: 45
+Estimated AXI time at 100 MHz: 0.00045 ms
+Actual simulation wall time (includes host tiling): 0.0145 ms
+First result: 8790
+Verified elements: 16
+Correctness: PASS
+Process wall time (startup, I/O and validation included): 9.722 ms
+Result matrix saved to: runtime/results/result_4_streaming.txt
+Matrix size: 16 x 16
+Policy: offload
+  CPU  explicit_simd          0.000800000 ms [ineligible for policy]
+  CPU  baseline_avx2          0.001100000 ms [ineligible for policy]
+  CPU  parallel_simd_6        0.001400000 ms [ineligible for policy]
+  CPU  parallel_simd_12       0.002300000 ms [ineligible for policy]
+  FPGA systolic_4x4_tiled     0.028800000 ms (simulated AXI estimate)
+  GPU  naive                  0.152950000 ms
+  GPU  tiled                  0.180300000 ms
+Scenario only: FPGA latency excludes host packing, accumulation and physical link overhead.
+Measured CPU/GPU and estimated FPGA times are not equivalent end-to-end measurements.
+Selected backend: FPGA
+Selected implementation: systolic_4x4_tiled
+Profile latency: 0.028800000 ms
+Lowest eligible profile value in this scenario; mixed measured and estimated timings are exploratory.
+FPGA execution target: Verilator simulation only; physical hardware not verified.
+
+Dispatching selected backend...
+Execution: Verilator RTL simulation (not physical FPGA)
+Simulated AXI cycles: 2880
+Estimated AXI time at 100 MHz: 0.0288 ms
+Actual simulation wall time (includes host tiling): 0.8618 ms
+First result: 10223
+Verified elements: 256
+Correctness: PASS
+Process wall time (startup, I/O and validation included): 11.551 ms
+Result matrix saved to: runtime/results/result_16_offload.txt
+Matrix size: 128 x 128
+Policy: offload
+  CPU  parallel_simd_6        0.084650000 ms [ineligible for policy]
+  CPU  baseline_avx2          0.183500000 ms [ineligible for policy]
+  CPU  parallel_simd_12       0.202000000 ms [ineligible for policy]
+  CPU  explicit_simd          0.323800000 ms [ineligible for policy]
+  FPGA systolic_4x4_tiled     14.745600000 ms (simulated AXI estimate)
+  GPU  tiled                  0.188750000 ms
+  GPU  naive                  0.189700000 ms
+Scenario only: FPGA latency excludes host packing, accumulation and physical link overhead.
+Measured CPU/GPU and estimated FPGA times are not equivalent end-to-end measurements.
+Selected backend: GPU
+Selected implementation: tiled
+Profile latency: 0.188750000 ms
+Lowest eligible profile value in this scenario; mixed measured and estimated timings are exploratory.
+
+Dispatching selected backend...
+GPU transfer + computation time (single run): 1.6352 ms
+First result: -32222
+Verified elements: 16384
+Correctness: PASS
+Process wall time (startup, I/O and validation included): 227.651 ms
+Result matrix saved to: runtime/results/result_128_offload.txt
+===== SYSTEM TEST 5 =====
+Matrix size: 16 x 16
+Policy: latency
+  CPU  explicit_simd          0.000800000 ms
+  CPU  baseline_avx2          0.001100000 ms
+  CPU  parallel_simd_6        0.001400000 ms
+  CPU  parallel_simd_12       0.002300000 ms
+  FPGA systolic_4x4_tiled     0.028800000 ms (simulated AXI estimate) [ineligible for policy]
+  GPU  naive                  0.152950000 ms
+  GPU  tiled                  0.180300000 ms
+Selected backend: CPU
+Selected implementation: explicit_simd
+Requested threads: 1
+Profile latency: 0.000800000 ms
+Lowest recorded median among eligible exact-size profiles.
+
+Dispatching selected backend...
+CPU computation time (single run): 0.0015 ms
+First result: 10223
+Verified elements: 256
+Correctness: PASS
+Process wall time (startup, I/O and validation included): 8.159 ms
+Result matrix saved to: runtime/results/result_16_latency.txt
+Matrix size: 512 x 512
+Policy: latency
+  CPU  parallel_simd_12       5.437150000 ms
+  CPU  parallel_simd_6        6.846650000 ms
+  CPU  baseline_avx2          11.084199500 ms
+  CPU  explicit_simd          21.839299500 ms
+  GPU  tiled                  1.138950000 ms
+  GPU  naive                  1.410250000 ms
+Selected backend: GPU
+Selected implementation: tiled
+Profile latency: 1.138950000 ms
+Lowest recorded median among eligible exact-size profiles.
+
+Dispatching selected backend...
+GPU transfer + computation time (single run): 2.5181 ms
+First result: 112248
+Verified elements: 262144
+Correctness: PASS
+Process wall time (startup, I/O and validation included): 450.835 ms
+Result matrix saved to: runtime/results/result_512_latency.txt
+Matrix size: 4 x 4
+Policy: streaming
+  CPU  baseline_avx2          0.000100000 ms [ineligible for policy]
+  CPU  explicit_simd          0.000100000 ms [ineligible for policy]
+  CPU  parallel_simd_6        0.000900000 ms [ineligible for policy]
+  CPU  parallel_simd_12       0.001200000 ms [ineligible for policy]
+  FPGA systolic_4x4_tiled     0.000450000 ms (simulated AXI estimate)
+Scenario only: FPGA latency excludes host packing, accumulation and physical link overhead.
+Measured CPU/GPU and estimated FPGA times are not equivalent end-to-end measurements.
+Selected backend: FPGA
+Selected implementation: systolic_4x4_tiled
+Profile latency: 0.000450000 ms
+Native 4x4 FPGA-local streaming scenario; selection is based on data placement, not a latency win.
+FPGA execution target: Verilator simulation only; physical hardware not verified.
+
+Dispatching selected backend...
+Execution: Verilator RTL simulation (not physical FPGA)
+Simulated AXI cycles: 45
+Estimated AXI time at 100 MHz: 0.00045 ms
+Actual simulation wall time (includes host tiling): 0.0148 ms
+First result: 8790
+Verified elements: 16
+Correctness: PASS
+Process wall time (startup, I/O and validation included): 10.361 ms
+Result matrix saved to: runtime/results/result_4_streaming.txt
+Matrix size: 16 x 16
+Policy: offload
+  CPU  explicit_simd          0.000800000 ms [ineligible for policy]
+  CPU  baseline_avx2          0.001100000 ms [ineligible for policy]
+  CPU  parallel_simd_6        0.001400000 ms [ineligible for policy]
+  CPU  parallel_simd_12       0.002300000 ms [ineligible for policy]
+  FPGA systolic_4x4_tiled     0.028800000 ms (simulated AXI estimate)
+  GPU  naive                  0.152950000 ms
+  GPU  tiled                  0.180300000 ms
+Scenario only: FPGA latency excludes host packing, accumulation and physical link overhead.
+Measured CPU/GPU and estimated FPGA times are not equivalent end-to-end measurements.
+Selected backend: FPGA
+Selected implementation: systolic_4x4_tiled
+Profile latency: 0.028800000 ms
+Lowest eligible profile value in this scenario; mixed measured and estimated timings are exploratory.
+FPGA execution target: Verilator simulation only; physical hardware not verified.
+
+Dispatching selected backend...
+Execution: Verilator RTL simulation (not physical FPGA)
+Simulated AXI cycles: 2880
+Estimated AXI time at 100 MHz: 0.0288 ms
+Actual simulation wall time (includes host tiling): 0.8677 ms
+First result: 10223
+Verified elements: 256
+Correctness: PASS
+Process wall time (startup, I/O and validation included): 11.022 ms
+Result matrix saved to: runtime/results/result_16_offload.txt
+Matrix size: 128 x 128
+Policy: offload
+  CPU  parallel_simd_6        0.084650000 ms [ineligible for policy]
+  CPU  baseline_avx2          0.183500000 ms [ineligible for policy]
+  CPU  parallel_simd_12       0.202000000 ms [ineligible for policy]
+  CPU  explicit_simd          0.323800000 ms [ineligible for policy]
+  FPGA systolic_4x4_tiled     14.745600000 ms (simulated AXI estimate)
+  GPU  tiled                  0.188750000 ms
+  GPU  naive                  0.189700000 ms
+Scenario only: FPGA latency excludes host packing, accumulation and physical link overhead.
+Measured CPU/GPU and estimated FPGA times are not equivalent end-to-end measurements.
+Selected backend: GPU
+Selected implementation: tiled
+Profile latency: 0.188750000 ms
+Lowest eligible profile value in this scenario; mixed measured and estimated timings are exploratory.
+
+Dispatching selected backend...
+GPU transfer + computation time (single run): 1.6426 ms
+First result: -32222
+Verified elements: 16384
+Correctness: PASS
+Process wall time (startup, I/O and validation included): 214.433 ms
+Result matrix saved to: runtime/results/result_128_offload.txt

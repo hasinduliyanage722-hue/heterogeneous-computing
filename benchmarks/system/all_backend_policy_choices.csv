@@ -1,0 +1,13 @@
+size,policy,selected_backend,implementation,profile_ms,profile_evidence,selected_process_median_ms,coverage_note
+4,latency,CPU,baseline_avx2,0.0001,measured_cpu,7.62580000446178,GPU has no N=4 profile
+4,simulation,CPU,baseline_avx2,0.0001,measured_cpu,7.62580000446178,GPU has no N=4 profile
+4,streaming,FPGA,systolic_4x4_tiled,0.00045,estimated_axi_100mhz,10.697699995944276,GPU has no N=4 profile
+4,offload,FPGA,systolic_4x4_tiled,0.00045,estimated_axi_100mhz,10.697699995944276,GPU has no N=4 profile
+16,latency,CPU,explicit_simd,0.0008,measured_cpu,7.5087000004714355,
+16,simulation,CPU,explicit_simd,0.0008,measured_cpu,7.5087000004714355,
+16,offload,FPGA,systolic_4x4_tiled,0.0288,estimated_axi_100mhz,10.037700005341321,
+128,latency,CPU,parallel_simd_6,0.08465,measured_cpu,14.992899996286724,
+128,simulation,CPU,parallel_simd_6,0.08465,measured_cpu,14.992899996286724,
+128,offload,GPU,tiled,0.18875,measured_gpu_end_to_end,267.8272960038157,
+256,latency,GPU,tiled,0.31975,measured_gpu_end_to_end,388.53869500599103,
+512,latency,GPU,tiled,1.13895,measured_gpu_end_to_end,513.6215029997402,

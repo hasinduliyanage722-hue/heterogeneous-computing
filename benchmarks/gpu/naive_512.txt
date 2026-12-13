@@ -1,0 +1,9 @@
+Matrix size: 512 x 512
+Threads per block: 256
+Total blocks: 1024
+Total threads: 262144
+Benchmark runs: 20
+Average kernel time: 0.823027 ms
+Average end-to-end time: 1.40895 ms
+First result: 3072
+Correctness: PASS
